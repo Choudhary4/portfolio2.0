@@ -1,26 +1,59 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-primary: #1a1a1a;
+  --color-secondary: #e63946;
+  --color-surface: #fdfcf0;
+  --color-background: #fdfcf0;
+  --color-on-background: #1a1a1a;
+  --color-on-surface: #1a1a1a;
+  --color-on-surface-variant: #444748;
+  --color-on-primary: #ffffff;
+  --color-outline: #1a1a1a;
+
+  --spacing-margin-desktop: 64px;
+  --spacing-container-max: 1440px;
+  --spacing-margin-mobile: 20px;
+  --spacing-gutter: 24px;
+  --spacing-unit: 8px;
+
+  --font-display: var(--font-playfair-display);
+  --font-accent: var(--font-syne);
+  --font-body: var(--font-inter);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer utilities {
+  .border-editorial {
+    @apply border-2 border-primary;
+  }
+  .border-editorial-thick {
+    @apply border-4 border-primary;
+  }
+  .border-editorial-thin {
+    @apply border border-primary/20;
+  }
+  .btn-editorial {
+    @apply inline-flex items-center justify-center border-2 border-primary bg-transparent text-primary hover:bg-primary hover:text-on-primary transition-colors duration-300 font-accent uppercase px-8 py-4 font-bold tracking-widest text-sm;
+  }
+  .link-editorial {
+    @apply font-accent uppercase text-primary hover:text-secondary transition-colors duration-200 relative after:content-[''] after:absolute after:-bottom-1 after:left-0 after:w-0 after:h-0.5 after:bg-secondary hover:after:w-full after:transition-all after:duration-300 font-bold tracking-widest text-sm;
+  }
+  .text-display-xl {
+    @apply text-6xl md:text-[120px] leading-tight md:leading-[110px] tracking-[-0.04em] font-black font-display;
+  }
+  .text-headline-lg {
+    @apply text-4xl md:text-[64px] leading-tight md:leading-[72px] font-bold font-display;
+  }
+  .text-headline-sm {
+    @apply text-2xl md:text-[32px] leading-snug md:leading-[40px] font-bold font-display;
+  }
+  .text-body-md {
+    @apply text-base md:text-[18px] leading-relaxed md:leading-[28px] font-normal font-body;
   }
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-background);
+  color: var(--color-on-background);
+  @apply font-body antialiased selection:bg-secondary selection:text-white flex flex-col min-h-screen;
 }

@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+
+<html class="dark scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Saurabh Kumar - Full-Stack Developer</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Outfit:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error": "#ffb4ab",
+                        "secondary-fixed-dim": "#ddb7ff",
+                        "primary": "#b0c6ff",
+                        "surface-container-low": "#181b24",
+                        "surface-container-high": "#272a33",
+                        "secondary": "#ddb7ff",
+                        "on-tertiary-fixed": "#370e00",
+                        "on-secondary": "#490080",
+                        "on-error-container": "#ffdad6",
+                        "tertiary-fixed-dim": "#ffb599",
+                        "on-tertiary-container": "#4f1700",
+                        "on-secondary-fixed": "#2c0051",
+                        "primary-fixed": "#d9e2ff",
+                        "on-primary-container": "#002661",
+                        "on-surface": "#e0e2ee",
+                        "surface-tint": "#b0c6ff",
+                        "inverse-primary": "#0058cb",
+                        "on-primary-fixed-variant": "#00429c",
+                        "on-tertiary-fixed-variant": "#7f2b00",
+                        "primary-fixed-dim": "#b0c6ff",
+                        "inverse-on-surface": "#2d3039",
+                        "on-secondary-fixed-variant": "#6900b3",
+                        "surface": "#10131b",
+                        "secondary-container": "#6f00be",
+                        "on-background": "#e0e2ee",
+                        "on-error": "#690005",
+                        "on-primary-fixed": "#001945",
+                        "tertiary-fixed": "#ffdbce",
+                        "surface-container-lowest": "#0b0e16",
+                        "tertiary": "#ffb599",
+                        "surface-container": "#1c1f28",
+                        "on-surface-variant": "#c2c6d8",
+                        "inverse-surface": "#e0e2ee",
+                        "secondary-fixed": "#f0dbff",
+                        "on-primary": "#002d6f",
+                        "surface-variant": "#32353e",
+                        "primary-container": "#568dff",
+                        "on-tertiary": "#5a1c00",
+                        "surface-container-highest": "#32353e",
+                        "tertiary-container": "#f36420",
+                        "surface-bright": "#363942",
+                        "surface-dim": "#10131b",
+                        "error-container": "#93000a",
+                        "outline": "#8c90a1",
+                        "background": "#10131b",
+                        "on-secondary-container": "#d6a9ff",
+                        "outline-variant": "#424655"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "section-gap": "120px",
+                        "gutter": "32px",
+                        "container-max": "1280px",
+                        "margin-mobile": "20px",
+                        "stack-gap": "24px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "display": ["Outfit"],
+                        "headline-md": ["Outfit"],
+                        "headline-lg-mobile": ["Outfit"],
+                        "headline-lg": ["Outfit"],
+                        "body-lg": ["Inter"],
+                        "label-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "display": ["64px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                        "headline-lg": ["48px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "label-md": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(18, 18, 18, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid transparent;
+            border-image: linear-gradient(to bottom right, rgba(255,255,255,0.15), rgba(255,255,255,0)) 1;
+            position: relative;
+            overflow: hidden;
+        }
+        .glass-card::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0) 100%);
+            pointer-events: none;
+        }
+        .glow-btn {
+            box-shadow: 0 0 30px rgba(86, 141, 255, 0.2);
+            transition: all 0.3s ease;
+        }
+        .glow-btn:hover {
+            box-shadow: 0 0 40px rgba(86, 141, 255, 0.4);
+            transform: scale(1.02);
+        }
+        .timeline-line {
+            background: linear-gradient(to bottom, theme('colors.primary-container'), transparent);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- Navigation -->
+<nav class="sticky top-0 w-full z-50 bg-surface/70 dark:bg-surface/70 backdrop-blur-xl border-b border-white/10 shadow-[0_8px_32px_0_rgba(0,0,0,0.3)]">
+<div class="flex justify-between items-center h-20 px-gutter max-w-container-max mx-auto">
+<div class="font-display text-headline-md font-bold text-primary dark:text-primary">SAURABH.DEV</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-primary font-bold border-b-2 border-primary pb-1 cursor-pointer transition-all active:scale-95 font-body-md text-body-md" href="#home">Home</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors cursor-pointer transition-all active:scale-95 hover:scale-105 duration-200 font-body-md text-body-md" href="#experience">Experience</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors cursor-pointer transition-all active:scale-95 hover:scale-105 duration-200 font-body-md text-body-md" href="#projects">Projects</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors cursor-pointer transition-all active:scale-95 hover:scale-105 duration-200 font-body-md text-body-md" href="#skills">Skills</a>
+</div>
+<button class="hidden md:block bg-primary-container text-on-primary-container px-6 py-2 rounded-full font-label-md glow-btn">Contact Me</button>
+<!-- Mobile Menu Icon (Visual only) -->
+<button class="md:hidden text-on-surface">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</div>
+</nav>
+<main class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+<!-- Hero Section -->
+<section class="min-h-[819px] flex flex-col justify-center py-section-gap relative" id="home">
+<div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-primary-container/10 via-background to-background -z-10"></div>
+<div class="max-w-3xl">
+<h1 class="font-display text-headline-lg-mobile md:text-display text-on-background mb-4">
+                    Saurabh Kumar
+                </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-2xl">
+                    Full-Stack Web App Developer &amp; Software Developer architecting robust, scalable, and high-performance digital experiences.
+                </p>
+<div class="flex flex-wrap gap-4 mb-12">
+<a class="w-12 h-12 rounded-full glass-card flex items-center justify-center text-on-surface hover:text-primary transition-colors group" href="#">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform">mail</span>
+</a>
+<a class="w-12 h-12 rounded-full glass-card flex items-center justify-center text-on-surface hover:text-primary transition-colors group" href="#">
+<svg class="w-6 h-6 group-hover:scale-110 transition-transform fill-current" viewbox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path></svg>
+</a>
+<a class="w-12 h-12 rounded-full glass-card flex items-center justify-center text-on-surface hover:text-primary transition-colors group" href="#">
+<svg class="w-6 h-6 group-hover:scale-110 transition-transform fill-current" viewbox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"></path></svg>
+</a>
+<a class="w-12 h-12 rounded-full glass-card flex items-center justify-center text-on-surface hover:text-primary transition-colors group" href="#">
+<svg class="w-6 h-6 group-hover:scale-110 transition-transform fill-current" viewbox="0 0 24 24"><path d="M16.102 17.93l-2.697 2.607c-.466.467-1.111.662-1.823.662s-1.357-.195-1.824-.662l-4.332-4.363c-.467-.467-.7-.924-.7-1.641s.233-1.174.7-1.641l8.03-8.082c.466-.467 1.111-.662 1.823-.662s1.357.195 1.824.662l2.697 2.606c.467.467.662 1.111.662 1.823s-.195 1.357-.662 1.824l-2.698 2.607zM11.68 15.01L15.34 11.35 12.68 8.69 9.02 12.35l2.66 2.66z"></path></svg>
+</a>
+</div>
+<button class="bg-primary-container text-on-primary-container px-8 py-4 rounded-full font-label-md flex items-center gap-2 glow-btn">
+<span class="material-symbols-outlined">download</span>
+                    Download Resume
+                </button>
+</div>
+</section>
+<!-- Experience Section -->
+<section class="py-section-gap" id="experience">
+<h2 class="font-headline-md text-headline-md text-on-background mb-16 flex items-center gap-4">
+<span class="material-symbols-outlined text-primary">work</span>
+                Experience
+            </h2>
+<div class="relative pl-8 md:pl-0">
+<!-- Timeline line -->
+<div class="absolute left-[11px] md:left-1/2 top-0 bottom-0 w-[2px] timeline-line md:-translate-x-1/2 hidden md:block"></div>
+<div class="absolute left-[11px] top-0 bottom-0 w-[2px] timeline-line md:hidden"></div>
+<!-- Experience Item 1 -->
+<div class="mb-stack-gap relative flex flex-col md:flex-row items-center justify-between">
+<div class="absolute left-[-29px] md:left-1/2 w-6 h-6 rounded-full bg-surface border-2 border-primary-container z-10 md:-translate-x-1/2 flex items-center justify-center">
+<div class="w-2 h-2 rounded-full bg-primary-container shadow-[0_0_10px_rgba(86,141,255,1)]"></div>
+</div>
+<div class="w-full md:w-5/12 glass-card p-6 rounded-xl md:text-right">
+<h3 class="font-label-md text-primary mb-1">Shopify Developer</h3>
+<h4 class="font-body-md text-on-background font-bold mb-2">ETO Doors Corp</h4>
+<p class="text-sm text-on-surface-variant">Developed custom Shopify apps and optimized storefront performance, increasing conversion rates by 15%.</p>
+</div>
+<div class="w-full md:w-5/12"></div>
+</div>
+<!-- Experience Item 2 -->
+<div class="mb-stack-gap relative flex flex-col md:flex-row-reverse items-center justify-between">
+<div class="absolute left-[-29px] md:left-1/2 w-6 h-6 rounded-full bg-surface border-2 border-primary-container z-10 md:-translate-x-1/2 flex items-center justify-center">
+<div class="w-2 h-2 rounded-full bg-primary-container shadow-[0_0_10px_rgba(86,141,255,1)]"></div>
+</div>
+<div class="w-full md:w-5/12 glass-card p-6 rounded-xl">
+<h3 class="font-label-md text-primary mb-1">Full-Stack Developer Intern</h3>
+<h4 class="font-body-md text-on-background font-bold mb-2">HireAnything</h4>
+<p class="text-sm text-on-surface-variant">Built core features using MERN stack, resulting in a 30% reduction in API response times.</p>
+</div>
+<div class="w-full md:w-5/12"></div>
+</div>
+<!-- Experience Item 3 -->
+<div class="mb-stack-gap relative flex flex-col md:flex-row items-center justify-between">
+<div class="absolute left-[-29px] md:left-1/2 w-6 h-6 rounded-full bg-surface border-2 border-primary-container z-10 md:-translate-x-1/2 flex items-center justify-center">
+<div class="w-2 h-2 rounded-full bg-primary-container shadow-[0_0_10px_rgba(86,141,255,1)]"></div>
+</div>
+<div class="w-full md:w-5/12 glass-card p-6 rounded-xl md:text-right">
+<h3 class="font-label-md text-primary mb-1">Software Developer Intern</h3>
+<h4 class="font-body-md text-on-background font-bold mb-2">Asiatic Society for Social Science Research</h4>
+<p class="text-sm text-on-surface-variant">Designed and implemented a scalable document management system using React and Firebase.</p>
+</div>
+<div class="w-full md:w-5/12"></div>
+</div>
+</div>
+</section>
+<!-- Projects Section -->
+<section class="py-section-gap" id="projects">
+<h2 class="font-headline-md text-headline-md text-on-background mb-16 flex items-center gap-4">
+<span class="material-symbols-outlined text-primary">code_blocks</span>
+                Featured Projects
+            </h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-gap">
+<!-- Project 1 -->
+<div class="glass-card rounded-xl overflow-hidden group cursor-pointer transition-transform duration-300 hover:-translate-y-2">
+<div class="h-48 bg-surface-variant relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-primary-container/20 to-transparent"></div>
+<span class="material-symbols-outlined absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-6xl text-primary/30 group-hover:scale-110 transition-transform">mail</span>
+</div>
+<div class="p-6">
+<h3 class="font-headline-md text-on-background mb-2">QuickMail</h3>
+<p class="font-body-md text-on-surface-variant mb-4">A comprehensive Email Campaign Management platform built with React, Node.js, and AWS SES.</p>
+<div class="flex gap-2">
+<span class="px-3 py-1 bg-surface-bright rounded-full text-xs text-primary">React</span>
+<span class="px-3 py-1 bg-surface-bright rounded-full text-xs text-primary">Node.js</span>
+</div>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="glass-card rounded-xl overflow-hidden group cursor-pointer transition-transform duration-300 hover:-translate-y-2">
+<div class="h-48 bg-surface-variant relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-tertiary-container/20 to-transparent"></div>
+<span class="material-symbols-outlined absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-6xl text-tertiary/30 group-hover:scale-110 transition-transform">api</span>
+</div>
+<div class="p-6">
+<h3 class="font-headline-md text-on-background mb-2">PostWomen</h3>
+<p class="font-body-md text-on-surface-variant mb-4">A lightweight, fast API testing tool designed for modern developer workflows.</p>
+<div class="flex gap-2">
+<span class="px-3 py-1 bg-surface-bright rounded-full text-xs text-primary">Next.js</span>
+<span class="px-3 py-1 bg-surface-bright rounded-full text-xs text-primary">Tailwind</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Skills Section -->
+<section class="py-section-gap" id="skills">
+<h2 class="font-headline-md text-headline-md text-on-background mb-16 flex items-center gap-4">
+<span class="material-symbols-outlined text-primary">build</span>
+                Technical Arsenal
+            </h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Frontend -->
+<div class="glass-card p-6 rounded-xl">
+<h3 class="font-label-md text-on-surface mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm text-primary">web</span> Frontend
+                    </h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1.5 bg-surface border border-outline-variant hover:border-primary transition-colors rounded-full text-sm">React</span>
+<span class="px-3 py-1.5 bg-surface border border-outline-variant hover:border-primary transition-colors rounded-full text-sm">Next.js</span>
+<span class="px-3 py-1.5 bg-surface border border-outline-variant hover:border-primary transition-colors rounded-full text-sm">Redux</span>
+<span class="px-3 py-1.5 bg-surface border border-outline-variant hover:border-primary transition-colors rounded-full text-sm">Tailwind</span>
+</div>
+</div>
+<!-- Backend -->
+<div class="glass-card p-6 rounded-xl">
+<h3 class="font-label-md text-on-surface mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm text-primary">dns</span> Backend
+                    </h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1.5 bg-surface border border-outline-variant hover:border-primary transition-colors rounded-full text-sm">Node.js</span>
+<span class="px-3 py-1.5 bg-surface border border-outline-variant hover:border-primary transition-colors rounded-full text-sm">Express</span>
+<span class="px-3 py-1.5 bg-surface border border-outline-variant hover:border-primary transition-colors rounded-full text-sm">MongoDB</span>
+</div>
+</div>
+<!-- Cloud & DevOps -->
+<div class="glass-card p-6 rounded-xl">
+<h3 class="font-label-md text-on-surface mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm text-primary">cloud</span> Cloud &amp; DevOps
+                    </h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1.5 bg-surface border border-outline-variant hover:border-primary transition-colors rounded-full text-sm">AWS</span>
+<span class="px-3 py-1.5 bg-surface border border-outline-variant hover:border-primary transition-colors rounded-full text-sm">Docker</span>
+</div>
+</div>
+<!-- Emerging -->
+<div class="glass-card p-6 rounded-xl">
+<h3 class="font-label-md text-on-surface mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm text-primary">psychology</span> Emerging
+                    </h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1.5 bg-surface border border-outline-variant hover:border-primary transition-colors rounded-full text-sm">GenAI</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Achievements & Education -->
+<section class="py-section-gap grid grid-cols-1 md:grid-cols-2 gap-stack-gap">
+<!-- Achievements -->
+<div>
+<h2 class="font-headline-md text-headline-md text-on-background mb-8 flex items-center gap-4">
+<span class="material-symbols-outlined text-primary">emoji_events</span>
+                    Achievements
+                </h2>
+<ul class="space-y-4">
+<li class="glass-card p-4 rounded-lg flex items-center gap-4 border-l-4 border-l-primary">
+<span class="material-symbols-outlined text-primary">military_tech</span>
+<span class="font-body-md text-on-surface">AIR 21570 in JEE Advanced</span>
+</li>
+<li class="glass-card p-4 rounded-lg flex items-center gap-4 border-l-4 border-l-primary">
+<span class="material-symbols-outlined text-primary">trophy</span>
+<span class="font-body-md text-on-surface">1st Prize IEEE Hackathon</span>
+</li>
+</ul>
+</div>
+<!-- Education -->
+<div>
+<h2 class="font-headline-md text-headline-md text-on-background mb-8 flex items-center gap-4">
+<span class="material-symbols-outlined text-primary">school</span>
+                    Education
+                </h2>
+<div class="glass-card p-6 rounded-xl border-t-4 border-t-primary-container">
+<h3 class="font-headline-md text-on-background text-xl mb-2">B.Tech in Information Technology</h3>
+<p class="font-body-md text-on-surface-variant mb-4">Rajiv Gandhi Institute of Petroleum Technology (RGIPT)</p>
+<div class="flex items-center gap-2 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">calendar_today</span>
+<span>Graduated</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-section-gap bg-surface-container-lowest dark:bg-surface-container-lowest border-t border-white/5">
+<div class="flex flex-col md:flex-row justify-between items-center px-gutter max-w-container-max mx-auto gap-stack-gap">
+<div class="font-display text-headline-md font-bold text-primary">SAURABH.DEV</div>
+<div class="font-body-md text-body-md text-on-surface-variant">© 2024 Saurabh Kumar. Engineered for Performance.</div>
+<div class="flex gap-stack-gap items-center">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary-container transition-colors" href="#">LinkedIn</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary-container transition-colors" href="#">GitHub</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary-container transition-colors" href="#">LeetCode</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary-container transition-colors" href="#">Contact</a>
+</div>
+</div>
+</footer>
+</body></html>

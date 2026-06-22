@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Saurabh Kumar - Editorial Portfolio</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts: Inter -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Design System Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed-variant": "#44474a",
+                    "background": "#f9f9f9",
+                    "primary": "#000000",
+                    "on-secondary-fixed": "#151c27",
+                    "secondary-fixed": "#dce2f3",
+                    "surface-container": "#eeeeee",
+                    "on-primary-fixed": "#1b1b1b",
+                    "on-tertiary-container": "#818488",
+                    "outline": "#7e7576",
+                    "inverse-on-surface": "#f1f1f1",
+                    "tertiary-fixed": "#e0e2e6",
+                    "primary-container": "#1b1b1b",
+                    "primary-fixed-dim": "#c6c6c6",
+                    "surface-bright": "#f9f9f9",
+                    "on-background": "#1b1b1b",
+                    "outline-variant": "#cfc4c5",
+                    "on-error": "#ffffff",
+                    "inverse-surface": "#303030",
+                    "surface": "#f9f9f9",
+                    "on-tertiary-fixed": "#191c1f",
+                    "on-surface-variant": "#4c4546",
+                    "on-primary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "secondary-container": "#dce2f3",
+                    "error": "#ba1a1a",
+                    "secondary": "#585f6c",
+                    "surface-container-highest": "#e2e2e2",
+                    "secondary-fixed-dim": "#c0c7d6",
+                    "tertiary": "#000000",
+                    "error-container": "#ffdad6",
+                    "on-surface": "#1b1b1b",
+                    "on-primary-fixed-variant": "#474747",
+                    "inverse-primary": "#c6c6c6",
+                    "tertiary-fixed-dim": "#c4c7ca",
+                    "surface-dim": "#dadada",
+                    "surface-tint": "#5e5e5e",
+                    "tertiary-container": "#191c1f",
+                    "on-secondary-fixed-variant": "#404754",
+                    "on-secondary-container": "#5e6572",
+                    "surface-container-low": "#f3f3f3",
+                    "primary-fixed": "#e2e2e2",
+                    "surface-variant": "#e2e2e2",
+                    "on-error-container": "#93000a",
+                    "on-tertiary": "#ffffff",
+                    "on-primary-container": "#848484",
+                    "surface-container-high": "#e8e8e8"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "16px",
+                    "section-gap": "80px",
+                    "stack-gap": "24px",
+                    "margin-page": "40px",
+                    "container-max": "720px"
+            },
+            "fontFamily": {
+                    "caption": ["Inter"],
+                    "headline-xl": ["Inter"],
+                    "body-md": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "label-md": ["Inter"],
+                    "headline-xl-mobile": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "headline-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "caption": ["13px", {"lineHeight": "18px", "fontWeight": "400"}],
+                    "headline-xl": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "body-md": ["16px", {"lineHeight": "26px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "headline-xl-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "800"}],
+                    "body-lg": ["18px", {"lineHeight": "30px", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        /* Custom utilities for editorial minimalism */
+        .list-square { list-style-type: square; }
+        .sharp-corners { border-radius: 0 !important; }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased selection:bg-primary selection:text-on-primary font-body-md">
+<!-- TopNavBar (Shared Component) -->
+<header class="w-full sticky top-0 z-50 border-b border-outline-variant dark:border-on-tertiary-container bg-background dark:bg-primary-container text-primary dark:text-on-primary font-body-md text-body-md transition-colors duration-200 flat no shadows">
+<nav class="flex justify-between items-center h-16 max-w-container-max mx-auto px-margin-page">
+<div class="text-headline-md font-headline-md text-primary dark:text-on-primary cursor-pointer transition-all duration-200">
+                Developer Portfolio
+            </div>
+<!-- Desktop Nav -->
+<ul class="hidden md:flex space-x-6 items-center">
+<li><a class="text-on-secondary-container dark:text-on-tertiary-container hover:text-primary dark:hover:text-on-primary transition-colors cursor-pointer hover:underline decoration-1 underline-offset-4" href="#experience">Experience</a></li>
+<li><a class="text-on-secondary-container dark:text-on-tertiary-container hover:text-primary dark:hover:text-on-primary transition-colors cursor-pointer hover:underline decoration-1 underline-offset-4" href="#projects">Projects</a></li>
+<li><a class="text-on-secondary-container dark:text-on-tertiary-container hover:text-primary dark:hover:text-on-primary transition-colors cursor-pointer hover:underline decoration-1 underline-offset-4" href="#skills">Skills</a></li>
+<li><a class="text-on-secondary-container dark:text-on-tertiary-container hover:text-primary dark:hover:text-on-primary transition-colors cursor-pointer hover:underline decoration-1 underline-offset-4" href="#contact">Contact</a></li>
+</ul>
+<div class="hidden md:block">
+<a class="cursor-pointer transition-all duration-200 hover:underline decoration-1 underline-offset-4 text-primary dark:text-on-primary" href="#">
+                    Download CV
+                </a>
+</div>
+<!-- Mobile Menu Trigger (Visual only for minimal structure) -->
+<div class="md:hidden flex items-center cursor-pointer transition-all duration-200">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">menu</span>
+</div>
+</nav>
+</header>
+<!-- Main Content Canvas -->
+<main class="max-w-container-max mx-auto px-margin-page py-section-gap flex flex-col gap-section-gap">
+<!-- Hero Section -->
+<section class="flex flex-col items-start pt-12 pb-8">
+<h1 class="font-headline-xl text-headline-xl text-primary md:hidden mb-4 tracking-tight">Saurabh Kumar</h1>
+<h1 class="font-headline-xl text-headline-xl text-primary hidden md:block mb-4 tracking-tight">Saurabh Kumar</h1>
+<h2 class="font-body-lg text-body-lg text-on-surface-variant mb-stack-gap max-w-lg leading-relaxed">
+                Full-Stack Web App Developer &amp; Software Developer
+            </h2>
+<div class="flex flex-wrap gap-6 mb-stack-gap font-body-md text-body-md">
+<a class="text-primary hover:underline decoration-1 underline-offset-4 transition-all" href="#">Email</a>
+<a class="text-primary hover:underline decoration-1 underline-offset-4 transition-all" href="#">LinkedIn</a>
+<a class="text-primary hover:underline decoration-1 underline-offset-4 transition-all" href="#">GitHub</a>
+<a class="text-primary hover:underline decoration-1 underline-offset-4 transition-all" href="#">LeetCode</a>
+</div>
+<a class="mt-4 inline-flex items-center justify-center border border-primary bg-surface-container-lowest text-primary px-8 py-3 font-label-md text-label-md sharp-corners hover:bg-primary hover:text-on-primary transition-colors duration-200" href="#">
+                Download Resume
+            </a>
+</section>
+<hr class="w-full border-t border-outline-variant"/>
+<!-- Experience Section -->
+<section class="flex flex-col gap-stack-gap" id="experience">
+<h3 class="font-headline-md text-headline-md text-primary mb-4">Experience</h3>
+<div class="flex flex-col gap-8">
+<!-- Job 1 -->
+<div class="flex flex-col">
+<div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline mb-2">
+<h4 class="font-label-md text-label-md font-bold text-primary uppercase tracking-widest">ETO Doors Corp</h4>
+<span class="font-caption text-caption text-on-tertiary-container mt-1 sm:mt-0">2022 - Present</span>
+</div>
+<div class="font-body-md text-body-md text-on-surface-variant font-medium mb-3">Software Developer</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                        Spearheaded the migration of legacy architecture to a modern React and Node.js stack. Optimized database queries resulting in a 40% reduction in load times. Collaborated closely with design teams to implement strict minimalist UI guidelines.
+                    </p>
+</div>
+<!-- Job 2 -->
+<div class="flex flex-col">
+<div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline mb-2">
+<h4 class="font-label-md text-label-md font-bold text-primary uppercase tracking-widest">HireAnything</h4>
+<span class="font-caption text-caption text-on-tertiary-container mt-1 sm:mt-0">2020 - 2022</span>
+</div>
+<div class="font-body-md text-body-md text-on-surface-variant font-medium mb-3">Full-Stack Developer</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                        Developed end-to-end features for a high-traffic marketplace platform. Architected scalable microservices using Express and MongoDB. Mentored junior developers and established code review protocols.
+                    </p>
+</div>
+<!-- Job 3 -->
+<div class="flex flex-col">
+<div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline mb-2">
+<h4 class="font-label-md text-label-md font-bold text-primary uppercase tracking-widest">Asiatic Society</h4>
+<span class="font-caption text-caption text-on-tertiary-container mt-1 sm:mt-0">2018 - 2020</span>
+</div>
+<div class="font-body-md text-body-md text-on-surface-variant font-medium mb-3">Web Developer</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                        Maintained and upgraded digital archives. Implemented custom CMS solutions and ensured WCAG compliance across all institutional web properties.
+                    </p>
+</div>
+</div>
+</section>
+<hr class="w-full border-t border-outline-variant"/>
+<!-- Projects Section -->
+<section class="flex flex-col gap-stack-gap" id="projects">
+<h3 class="font-headline-md text-headline-md text-primary mb-4">Projects</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-gap">
+<!-- Project 1 -->
+<div class="border border-outline-variant bg-surface-container-lowest p-8 sharp-corners flex flex-col group hover:bg-surface transition-colors duration-300">
+<div class="flex justify-between items-start mb-4">
+<h4 class="font-label-md text-label-md font-bold text-primary uppercase tracking-widest">QuickMail</h4>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors" style="font-variation-settings: 'FILL' 0;">arrow_outward</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">
+                        A lightweight, high-performance transactional email API wrapper. Built with Node.js and Redis for queue management, focusing on developer ergonomics and minimal latency.
+                    </p>
+<div class="flex flex-wrap gap-2 mt-auto">
+<span class="font-caption text-caption text-on-tertiary-container">Node.js</span>
+<span class="font-caption text-caption text-on-tertiary-container">Redis</span>
+<span class="font-caption text-caption text-on-tertiary-container">AWS SES</span>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="border border-outline-variant bg-surface-container-lowest p-8 sharp-corners flex flex-col group hover:bg-surface transition-colors duration-300">
+<div class="flex justify-between items-start mb-4">
+<h4 class="font-label-md text-label-md font-bold text-primary uppercase tracking-widest">PostWomen</h4>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors" style="font-variation-settings: 'FILL' 0;">arrow_outward</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">
+                        An open-source API testing client with a strictly minimalist interface. Designed as a lightweight alternative to bloated enterprise tools, prioritizing keyboard navigation.
+                    </p>
+<div class="flex flex-wrap gap-2 mt-auto">
+<span class="font-caption text-caption text-on-tertiary-container">React</span>
+<span class="font-caption text-caption text-on-tertiary-container">Electron</span>
+<span class="font-caption text-caption text-on-tertiary-container">Tailwind</span>
+</div>
+</div>
+</div>
+</section>
+<hr class="w-full border-t border-outline-variant"/>
+<!-- Skills Section -->
+<section class="flex flex-col gap-stack-gap" id="skills">
+<h3 class="font-headline-md text-headline-md text-primary mb-4">Skills</h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-y-8 gap-x-12">
+<div class="flex flex-col">
+<h4 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest mb-4">Frontend</h4>
+<div class="flex flex-wrap gap-2">
+<span class="bg-surface-container text-primary px-4 py-2 font-caption text-caption sharp-corners">React</span>
+<span class="bg-surface-container text-primary px-4 py-2 font-caption text-caption sharp-corners">Next.js</span>
+<span class="bg-surface-container text-primary px-4 py-2 font-caption text-caption sharp-corners">Redux</span>
+<span class="bg-surface-container text-primary px-4 py-2 font-caption text-caption sharp-corners">Tailwind</span>
+</div>
+</div>
+<div class="flex flex-col">
+<h4 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest mb-4">Backend</h4>
+<div class="flex flex-wrap gap-2">
+<span class="bg-surface-container text-primary px-4 py-2 font-caption text-caption sharp-corners">Node.js</span>
+<span class="bg-surface-container text-primary px-4 py-2 font-caption text-caption sharp-corners">Express</span>
+<span class="bg-surface-container text-primary px-4 py-2 font-caption text-caption sharp-corners">MongoDB</span>
+</div>
+</div>
+<div class="flex flex-col">
+<h4 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest mb-4">Cloud &amp; Ops</h4>
+<div class="flex flex-wrap gap-2">
+<span class="bg-surface-container text-primary px-4 py-2 font-caption text-caption sharp-corners">AWS</span>
+<span class="bg-surface-container text-primary px-4 py-2 font-caption text-caption sharp-corners">Docker</span>
+</div>
+</div>
+<div class="flex flex-col">
+<h4 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest mb-4">Emerging</h4>
+<div class="flex flex-wrap gap-2">
+<span class="bg-surface-container text-primary px-4 py-2 font-caption text-caption sharp-corners">GenAI</span>
+<span class="bg-surface-container text-primary px-4 py-2 font-caption text-caption sharp-corners">LLM Integration</span>
+</div>
+</div>
+</div>
+</section>
+<hr class="w-full border-t border-outline-variant"/>
+<!-- Education & Achievements -->
+<section class="flex flex-col gap-stack-gap pb-12">
+<h3 class="font-headline-md text-headline-md text-primary mb-4">Education &amp; Achievements</h3>
+<ul class="list-square list-inside space-y-4 font-body-md text-body-md text-on-surface-variant marker:text-primary">
+<li><span class="font-medium text-primary">Bachelor of Science in Computer Science</span>, State University. Graduated with Honors.</li>
+<li>Awarded <span class="font-medium text-primary">Best Performance Optimization</span> at the 2021 Global Hackathon for reducing API response times by 60%.</li>
+<li>Certified AWS Solutions Architect - Associate.</li>
+<li>Open source contributor to various minimalist UI libraries and build tools.</li>
+</ul>
+</section>
+</main>
+<!-- Footer (Shared Component) -->
+<footer class="w-full py-section-gap border-t border-outline-variant dark:border-on-tertiary-container bg-background dark:bg-primary-container text-primary dark:text-on-primary font-caption text-caption flat no shadows" id="contact">
+<div class="flex flex-col md:flex-row justify-between items-center max-w-container-max mx-auto px-margin-page gap-stack-gap">
+<div class="text-label-md font-label-md text-primary dark:text-on-primary">
+                Developer Portfolio
+            </div>
+<div class="text-on-tertiary-container dark:text-on-tertiary-fixed-variant text-center md:text-left">
+                © 2024 Developer Portfolio. Built with intentionality.
+            </div>
+<ul class="flex space-x-6 items-center">
+<li><a class="text-on-tertiary-container dark:text-on-tertiary-fixed-variant hover:text-primary dark:hover:text-on-primary transition-colors cursor-pointer" href="#">LinkedIn</a></li>
+<li><a class="text-on-tertiary-container dark:text-on-tertiary-fixed-variant hover:text-primary dark:hover:text-on-primary transition-colors cursor-pointer" href="#">GitHub</a></li>
+<li><a class="text-on-tertiary-container dark:text-on-tertiary-fixed-variant hover:text-primary dark:hover:text-on-primary transition-colors cursor-pointer" href="#">Twitter</a></li>
+</ul>
+</div>
+</footer>
+</body></html>

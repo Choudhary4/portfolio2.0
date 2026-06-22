@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Saurabh Kumar - Portfolio</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:wght@400;500;600;700;800;900&amp;family=Syne:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary": "#b7102a",
+                        "on-tertiary-fixed-variant": "#484645",
+                        "on-primary-fixed-variant": "#474746",
+                        "tertiary-fixed": "#e6e2df",
+                        "primary-container": "#1c1b1b",
+                        "surface": "#faf9f9",
+                        "on-secondary": "#ffffff",
+                        "on-background": "#1a1c1c",
+                        "on-primary-container": "#858383",
+                        "surface-dim": "#dadada",
+                        "surface-container": "#eeeeed",
+                        "outline-variant": "#c4c7c7",
+                        "tertiary-container": "#1c1b1a",
+                        "on-surface-variant": "#444748",
+                        "inverse-on-surface": "#f1f0f0",
+                        "on-surface": "#1a1c1c",
+                        "surface-container-highest": "#e3e2e2",
+                        "secondary-fixed-dim": "#ffb3b1",
+                        "surface-tint": "#5f5e5e",
+                        "secondary-fixed": "#ffdad8",
+                        "on-error": "#ffffff",
+                        "inverse-surface": "#2f3131",
+                        "surface-bright": "#faf9f9",
+                        "background": "#faf9f9",
+                        "on-tertiary-fixed": "#1c1b1a",
+                        "on-secondary-container": "#fffbff",
+                        "on-error-container": "#93000a",
+                        "surface-variant": "#e3e2e2",
+                        "tertiary": "#000000",
+                        "error": "#ba1a1a",
+                        "on-primary": "#ffffff",
+                        "inverse-primary": "#c8c6c5",
+                        "on-tertiary-container": "#868382",
+                        "primary-fixed-dim": "#c8c6c5",
+                        "primary": "#000000",
+                        "surface-container-low": "#f4f3f3",
+                        "on-primary-fixed": "#1c1b1b",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-container": "#db313f",
+                        "surface-container-high": "#e9e8e8",
+                        "primary-fixed": "#e5e2e1",
+                        "tertiary-fixed-dim": "#cac6c4",
+                        "error-container": "#ffdad6",
+                        "on-tertiary": "#ffffff",
+                        "outline": "#747878",
+                        "on-secondary-fixed": "#410007",
+                        "on-secondary-fixed-variant": "#92001c"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "container-max": "1440px",
+                        "margin-mobile": "20px",
+                        "gutter": "24px",
+                        "unit": "8px"
+                    },
+                    "fontFamily": {
+                        "display-xl": ["Playfair Display"],
+                        "accent-label": ["Syne"],
+                        "body-sm": ["Inter"],
+                        "headline-lg": ["Playfair Display"],
+                        "display-xl-mobile": ["Playfair Display"],
+                        "headline-sm": ["Playfair Display"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "display-xl": ["120px", { "lineHeight": "110px", "letterSpacing": "-0.04em", "fontWeight": "900" }],
+                        "accent-label": ["14px", { "lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "700" }],
+                        "body-sm": ["14px", { "lineHeight": "22px", "fontWeight": "400" }],
+                        "headline-lg": ["64px", { "lineHeight": "72px", "fontWeight": "700" }],
+                        "display-xl-mobile": ["64px", { "lineHeight": "60px", "letterSpacing": "-0.02em", "fontWeight": "900" }],
+                        "headline-sm": ["32px", { "lineHeight": "40px", "fontWeight": "700" }],
+                        "body-md": ["18px", { "lineHeight": "28px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style type="text/tailwindcss">
+        @layer utilities {
+            .border-editorial {
+                @apply border-2 border-primary;
+            }
+            .border-editorial-thick {
+                @apply border-4 border-primary;
+            }
+            .border-editorial-thin {
+                @apply border border-primary/20;
+            }
+            .btn-editorial {
+                @apply inline-flex items-center justify-center border-2 border-primary bg-transparent text-primary hover:bg-primary hover:text-on-primary transition-colors duration-300 font-accent-label text-accent-label uppercase px-8 py-4;
+            }
+            .link-editorial {
+                @apply font-accent-label text-accent-label uppercase text-primary hover:text-secondary transition-colors duration-200 relative after:content-[''] after:absolute after:-bottom-1 after:left-0 after:w-0 after:h-0.5 after:bg-secondary hover:after:w-full after:transition-all after:duration-300;
+            }
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased selection:bg-secondary selection:text-on-secondary flex flex-col min-h-screen">
+<!-- TopNavBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-margin-mobile md:px-margin-desktop py-6 bg-background/90 backdrop-blur-sm border-b-4 border-primary">
+<a class="font-headline-sm text-headline-sm font-bold tracking-tighter text-primary" href="#">
+            SAURABH KUMAR
+        </a>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="font-accent-label text-accent-label uppercase text-on-surface hover:text-secondary transition-colors hover:bg-primary hover:text-on-primary px-3 py-1 duration-200 active:scale-95" href="#work">WORK</a>
+<a class="font-accent-label text-accent-label uppercase text-on-surface hover:text-secondary transition-colors hover:bg-primary hover:text-on-primary px-3 py-1 duration-200 active:scale-95" href="#archive">ARCHIVE</a>
+<a class="font-accent-label text-accent-label uppercase text-on-surface hover:text-secondary transition-colors hover:bg-primary hover:text-on-primary px-3 py-1 duration-200 active:scale-95" href="#journal">JOURNAL</a>
+<a class="font-accent-label text-accent-label uppercase text-secondary border-b-2 border-secondary px-3 py-1 active:scale-95" href="#about">ABOUT</a>
+</nav>
+<button class="font-accent-label text-accent-label uppercase text-primary border-2 border-primary px-6 py-2 hover:bg-primary hover:text-on-primary transition-all duration-200 active:scale-95">
+            HIRE
+        </button>
+</header>
+<main class="flex-grow pt-[120px]">
+<!-- Hero Section -->
+<section class="min-h-[819px] flex flex-col justify-center px-margin-mobile md:px-margin-desktop py-24 relative overflow-hidden">
+<div class="max-w-[1440px] mx-auto w-full grid grid-cols-1 md:grid-cols-12 gap-gutter relative z-10">
+<div class="md:col-span-10 md:col-start-2 flex flex-col items-start gap-8">
+<h1 class="font-display-xl-mobile text-display-xl-mobile md:font-display-xl md:text-display-xl text-primary max-w-5xl leading-none">
+                        SAURABH <br/> KUMAR
+                    </h1>
+<div class="w-24 h-1 bg-primary"></div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">
+                        Full-Stack Web App Developer &amp; Software Developer crafting robust, scalable digital experiences with precision and brutalist aesthetics.
+                    </p>
+<div class="flex flex-wrap gap-6 items-center mt-8">
+<a class="btn-editorial bg-primary text-on-primary hover:bg-secondary" href="#">
+                            Download Resume
+                        </a>
+<div class="flex gap-4">
+<a class="link-editorial" href="#">EMAIL</a>
+<a class="link-editorial" href="#">LINKEDIN</a>
+<a class="link-editorial" href="#">GITHUB</a>
+<a class="link-editorial" href="#">LEETCODE</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Decorative structural element -->
+<div class="absolute right-0 top-1/4 w-1/3 h-1/2 border-l-4 border-t-4 border-primary pointer-events-none opacity-10"></div>
+</section>
+<!-- Experience Section -->
+<section class="px-margin-mobile md:px-margin-desktop py-32 border-t-4 border-primary" id="work">
+<div class="max-w-[1440px] mx-auto">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary mb-24 uppercase tracking-tighter">
+                    Selected<br/>Experience
+                </h2>
+<div class="flex flex-col gap-16">
+<!-- ETO Doors Corp -->
+<article class="grid grid-cols-1 md:grid-cols-12 gap-gutter border-t border-primary/20 pt-8 hover:border-primary transition-colors duration-300 group">
+<div class="md:col-span-3">
+<span class="font-accent-label text-accent-label text-on-surface-variant uppercase">May 2024 - Present</span>
+</div>
+<div class="md:col-span-9 flex flex-col gap-4">
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors">ETO Doors Corp</h3>
+<p class="font-accent-label text-accent-label text-primary uppercase">Full Stack Web App Developer</p>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-3xl mt-4">
+                                Engineered scalable full-stack solutions enhancing operational efficiency. Orchestrated cloud deployments and optimized database queries to ensure seamless digital transactions for a high-volume manufacturing e-commerce platform.
+                            </p>
+<div class="flex gap-2 mt-4 flex-wrap">
+<span class="px-3 py-1 border border-primary font-accent-label text-[10px] uppercase">React</span>
+<span class="px-3 py-1 border border-primary font-accent-label text-[10px] uppercase">Node.js</span>
+<span class="px-3 py-1 border border-primary font-accent-label text-[10px] uppercase">PostgreSQL</span>
+</div>
+</div>
+</article>
+<!-- HireAnything -->
+<article class="grid grid-cols-1 md:grid-cols-12 gap-gutter border-t border-primary/20 pt-8 hover:border-primary transition-colors duration-300 group">
+<div class="md:col-span-3">
+<span class="font-accent-label text-accent-label text-on-surface-variant uppercase">Jan 2024 - Apr 2024</span>
+</div>
+<div class="md:col-span-9 flex flex-col gap-4">
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors">HireAnything</h3>
+<p class="font-accent-label text-accent-label text-primary uppercase">Software Developer Intern</p>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-3xl mt-4">
+                                Developed core features for a dynamic hiring platform. Integrated third-party APIs and improved frontend performance, contributing to a 20% increase in user retention rates during the beta phase.
+                            </p>
+<div class="flex gap-2 mt-4 flex-wrap">
+<span class="px-3 py-1 border border-primary font-accent-label text-[10px] uppercase">Vue.js</span>
+<span class="px-3 py-1 border border-primary font-accent-label text-[10px] uppercase">Python</span>
+<span class="px-3 py-1 border border-primary font-accent-label text-[10px] uppercase">AWS</span>
+</div>
+</div>
+</article>
+<!-- Asiatic Society -->
+<article class="grid grid-cols-1 md:grid-cols-12 gap-gutter border-t border-primary/20 pt-8 hover:border-primary transition-colors duration-300 group">
+<div class="md:col-span-3">
+<span class="font-accent-label text-accent-label text-on-surface-variant uppercase">Jun 2023 - Aug 2023</span>
+</div>
+<div class="md:col-span-9 flex flex-col gap-4">
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors">Asiatic Society</h3>
+<p class="font-accent-label text-accent-label text-primary uppercase">Software Developer Intern</p>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-3xl mt-4">
+                                Digitized archival records by developing a custom content management system. Implemented robust search algorithms to parse historical data efficiently, supporting ongoing academic research initiatives.
+                            </p>
+<div class="flex gap-2 mt-4 flex-wrap">
+<span class="px-3 py-1 border border-primary font-accent-label text-[10px] uppercase">PHP</span>
+<span class="px-3 py-1 border border-primary font-accent-label text-[10px] uppercase">MySQL</span>
+<span class="px-3 py-1 border border-primary font-accent-label text-[10px] uppercase">JavaScript</span>
+</div>
+</div>
+</article>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-auto pt-20 pb-10 px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-start md:items-center gap-gutter border-t-4 border-primary bg-background">
+<div class="font-headline-sm text-headline-sm font-bold text-primary">
+            © 2024 SAURABH KUMAR. BUILT AS CRAFT.
+        </div>
+<div class="flex flex-wrap gap-8">
+<a class="font-accent-label text-accent-label uppercase text-on-surface-variant hover:text-secondary underline decoration-2 underline-offset-4 opacity-80 hover:opacity-100 transition-opacity" href="#">INSTAGRAM</a>
+<a class="font-accent-label text-accent-label uppercase text-on-surface-variant hover:text-secondary underline decoration-2 underline-offset-4 opacity-80 hover:opacity-100 transition-opacity" href="#">LINKEDIN</a>
+<a class="font-accent-label text-accent-label uppercase text-on-surface-variant hover:text-secondary underline decoration-2 underline-offset-4 opacity-80 hover:opacity-100 transition-opacity" href="#">GITHUB</a>
+<a class="font-accent-label text-accent-label uppercase text-on-surface-variant hover:text-secondary underline decoration-2 underline-offset-4 opacity-80 hover:opacity-100 transition-opacity" href="#">EMAIL</a>
+</div>
+</footer>
+</body></html>
